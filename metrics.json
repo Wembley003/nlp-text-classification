@@ -1,0 +1,27 @@
+{
+  "dataset": "cardiffnlp/tweet_sentiment_multilingual",
+  "source": "https://huggingface.co/datasets/cardiffnlp/tweet_sentiment_multilingual",
+  "language": "spanish",
+  "fallback_used": false,
+  "n_train": 1839,
+  "n_test": 870,
+  "labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "epochs": 5,
+  "training_seconds": 24.9,
+  "baseline_tfidf_logreg": {
+    "accuracy": 0.5344827586206896,
+    "precision_macro": 0.5338987006245438,
+    "recall_macro": 0.5344827586206896,
+    "f1_macro": 0.5341166182535161
+  },
+  "keras": {
+    "accuracy": 0.5149425287356322,
+    "precision_macro": 0.517270051344711,
+    "recall_macro": 0.5149425287356322,
+    "f1_macro": 0.5043035905458902
+  }
+}

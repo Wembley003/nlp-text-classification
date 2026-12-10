@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+nlp-venv/
+data/
+models/
+*.keras
+metrics.json
+.DS_Store
